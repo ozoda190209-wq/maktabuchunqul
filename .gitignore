@@ -1,0 +1,5 @@
+config.py
+users.json
+__pycache__/
+*.pyc
+.venv/
